@@ -6,24 +6,24 @@
       "city": "东莞",
       "url": "/publish/forecast/AGD/dongzuo.html"
     },
-    "publish_time": "2026-12-11 23:15",
+    "publish_time": "2026-12-12 15:15",
     "weather": {
-      "temperature": 15.7,
-      "temperatureDiff": 0,
+      "temperature": 18.8,
+      "temperatureDiff": 2.8,
       "airpressure": 9999,
-      "humidity": 88,
+      "humidity": 78,
       "rain": 0,
-      "rcomfort": 54,
-      "icomfort": -1,
+      "rcomfort": 61,
+      "icomfort": 0,
       "info": "-",
       "img": "9999",
-      "feelst": 15.2
+      "feelst": 20.1
     },
     "wind": {
       "direct": "东北风",
-      "degree": 58,
+      "degree": 66,
       "power": "微风",
-      "speed": 3.1
+      "speed": 1
     },
     "warn": {
       "alert": "9999",
@@ -39,8 +39,8 @@
       "pic2": "9999"
     },
     "sunriseSunset": {
-      "sunrise": "2026-12-11 06:55",
-      "sunset": "2026-12-11 17:40"
+      "sunrise": "2026-12-12 06:56",
+      "sunset": "2026-12-12 17:41"
     }
   },
   "predict": {
@@ -50,20 +50,47 @@
       "city": "东莞",
       "url": "/publish/forecast/AGD/dongzuo.html"
     },
-    "publish_time": "2026-12-11 20:00",
+    "publish_time": "2026-12-12 12:00",
     "detail": [
       {
-        "date": "2026-12-11",
-        "pt": "2026-12-11 20:00",
+        "date": "2026-12-12",
+        "pt": "2026-12-12 12:00",
         "day": {
           "weather": {
-            "info": "9999",
-            "img": "9999",
-            "temperature": "9999"
+            "info": "多云",
+            "img": "1",
+            "temperature": "20"
           },
           "wind": {
-            "direct": "9999",
-            "power": "9999"
+            "direct": "无持续风向",
+            "power": "微风"
+          }
+        },
+        "night": {
+          "weather": {
+            "info": "中雨",
+            "img": "8",
+            "temperature": "15"
+          },
+          "wind": {
+            "direct": "无持续风向",
+            "power": "微风"
+          }
+        },
+        "precipitation": 24.9
+      },
+      {
+        "date": "2026-12-13",
+        "pt": "2026-12-12 12:00",
+        "day": {
+          "weather": {
+            "info": "小雨",
+            "img": "7",
+            "temperature": "21"
+          },
+          "wind": {
+            "direct": "无持续风向",
+            "power": "微风"
           }
         },
         "night": {
@@ -77,70 +104,16 @@
             "power": "微风"
           }
         },
-        "precipitation": 0
-      },
-      {
-        "date": "2026-12-12",
-        "pt": "2026-12-11 20:00",
-        "day": {
-          "weather": {
-            "info": "多云",
-            "img": "1",
-            "temperature": "21"
-          },
-          "wind": {
-            "direct": "无持续风向",
-            "power": "微风"
-          }
-        },
-        "night": {
-          "weather": {
-            "info": "中雨",
-            "img": "8",
-            "temperature": "19"
-          },
-          "wind": {
-            "direct": "无持续风向",
-            "power": "微风"
-          }
-        },
-        "precipitation": 16.4
-      },
-      {
-        "date": "2026-12-13",
-        "pt": "2026-12-11 20:00",
-        "day": {
-          "weather": {
-            "info": "小雨",
-            "img": "7",
-            "temperature": "24"
-          },
-          "wind": {
-            "direct": "无持续风向",
-            "power": "微风"
-          }
-        },
-        "night": {
-          "weather": {
-            "info": "多云",
-            "img": "1",
-            "temperature": "18"
-          },
-          "wind": {
-            "direct": "无持续风向",
-            "power": "微风"
-          }
-        },
-        "precipitation": 0
+        "precipitation": 7.7
       },
       {
         "date": "2026-12-14",
-        "pt": "2026-12-11 20:00",
+        "pt": "2026-12-12 12:00",
         "day": {
           "weather": {
             "info": "晴",
             "img": "0",
-            "temperature": "21"
+            "temperature": "20"
           },
           "wind": {
             "direct": "无持续风向",
@@ -162,7 +135,7 @@
       },
       {
         "date": "2026-12-15",
-        "pt": "2026-12-11 20:00",
+        "pt": "2026-12-12 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -189,7 +162,7 @@
       },
       {
         "date": "2026-12-16",
-        "pt": "2026-12-11 20:00",
+        "pt": "2026-12-12 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -216,7 +189,7 @@
       },
       {
         "date": "2026-12-17",
-        "pt": "2026-12-11 20:00",
+        "pt": "2026-12-12 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -240,26 +213,44 @@
           }
         },
         "precipitation": 0
+      },
+      {
+        "date": "2026-12-18",
+        "pt": "2026-12-12 12:00",
+        "day": {
+          "weather": {
+            "info": "多云",
+            "img": "1",
+            "temperature": "23"
+          },
+          "wind": {
+            "direct": "无持续风向",
+            "power": "微风"
+          }
+        },
+        "night": {
+          "weather": {
+            "info": "多云",
+            "img": "1",
+            "temperature": "15"
+          },
+          "wind": {
+            "direct": "无持续风向",
+            "power": "微风"
+          }
+        },
+        "precipitation": 0
       }
     ]
   },
   "air": {
-    "forecasttime": "2026-12-11 23:00",
-    "aqi": 19,
+    "forecasttime": "2026-12-12 15:00",
+    "aqi": 31,
     "aq": 1,
     "text": "优",
     "aqiCode": "99092"
   },
   "tempchart": [
-    {
-      "time": "2026/12/04",
-      "max_temp": 26,
-      "min_temp": 22.3,
-      "day_img": "9999",
-      "day_text": "9999",
-      "night_img": "9999",
-      "night_text": "9999"
-    },
     {
       "time": "2026/12/05",
       "max_temp": 28.8,
@@ -317,16 +308,16 @@
     {
       "time": "2026/12/11",
       "max_temp": 16.1,
-      "min_temp": 15.5,
+      "min_temp": 13.7,
       "day_img": "9999",
       "day_text": "9999",
-      "night_img": "1",
-      "night_text": "多云"
+      "night_img": "9999",
+      "night_text": "9999"
     },
     {
       "time": "2026/12/12",
-      "max_temp": 21.1,
-      "min_temp": 19.5,
+      "max_temp": 20,
+      "min_temp": 15.4,
       "day_img": "1",
       "day_text": "多云",
       "night_img": "8",
@@ -334,8 +325,8 @@
     },
     {
       "time": "2026/12/13",
-      "max_temp": 24.4,
-      "min_temp": 18.6,
+      "max_temp": 21.2,
+      "min_temp": 15.9,
       "day_img": "7",
       "day_text": "小雨",
       "night_img": "1",
@@ -343,8 +334,8 @@
     },
     {
       "time": "2026/12/14",
-      "max_temp": 21.4,
-      "min_temp": 14.3,
+      "max_temp": 20.3,
+      "min_temp": 14.9,
       "day_img": "0",
       "day_text": "晴",
       "night_img": "1",
@@ -376,9 +367,226 @@
       "day_text": "多云",
       "night_img": "1",
       "night_text": "多云"
+    },
+    {
+      "time": "2026/12/18",
+      "max_temp": 23.3,
+      "min_temp": 15.5,
+      "day_img": "1",
+      "day_text": "多云",
+      "night_img": "1",
+      "night_text": "多云"
     }
   ],
   "passedchart": [
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 18.8,
+      "tempDiff": "",
+      "humidity": 80,
+      "pressure": 1011,
+      "windDirection": 68,
+      "windSpeed": 2.1,
+      "time": "2026-12-12 15:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 18.5,
+      "tempDiff": "",
+      "humidity": 80,
+      "pressure": 1012,
+      "windDirection": 114,
+      "windSpeed": 3.1,
+      "time": "2026-12-12 14:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 17.6,
+      "tempDiff": "",
+      "humidity": 81,
+      "pressure": 1013,
+      "windDirection": 23,
+      "windSpeed": 2.4,
+      "time": "2026-12-12 13:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 17.4,
+      "tempDiff": "",
+      "humidity": 80,
+      "pressure": 1015,
+      "windDirection": 53,
+      "windSpeed": 1.6,
+      "time": "2026-12-12 12:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 17.1,
+      "tempDiff": "",
+      "humidity": 80,
+      "pressure": 1015,
+      "windDirection": 51,
+      "windSpeed": 2.9,
+      "time": "2026-12-12 11:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 16.2,
+      "tempDiff": "",
+      "humidity": 84,
+      "pressure": 1015,
+      "windDirection": 53,
+      "windSpeed": 4.1,
+      "time": "2026-12-12 10:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.9,
+      "tempDiff": "",
+      "humidity": 84,
+      "pressure": 1016,
+      "windDirection": 84,
+      "windSpeed": 4.1,
+      "time": "2026-12-12 09:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.5,
+      "tempDiff": "",
+      "humidity": 85,
+      "pressure": 1015,
+      "windDirection": 59,
+      "windSpeed": 4.7,
+      "time": "2026-12-12 08:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.1,
+      "tempDiff": "",
+      "humidity": 88,
+      "pressure": 1015,
+      "windDirection": 79,
+      "windSpeed": 4.1,
+      "time": "2026-12-12 07:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.2,
+      "tempDiff": "",
+      "humidity": 87,
+      "pressure": 1014,
+      "windDirection": 71,
+      "windSpeed": 3.4,
+      "time": "2026-12-12 06:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.1,
+      "tempDiff": "",
+      "humidity": 86,
+      "pressure": 1015,
+      "windDirection": 67,
+      "windSpeed": 4.4,
+      "time": "2026-12-12 05:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15,
+      "tempDiff": "",
+      "humidity": 87,
+      "pressure": 1015,
+      "windDirection": 82,
+      "windSpeed": 4.9,
+      "time": "2026-12-12 04:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.2,
+      "tempDiff": "",
+      "humidity": 87,
+      "pressure": 1015,
+      "windDirection": 51,
+      "windSpeed": 3.5,
+      "time": "2026-12-12 03:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 14.8,
+      "tempDiff": "",
+      "humidity": 90,
+      "pressure": 1015,
+      "windDirection": 75,
+      "windSpeed": 2.6,
+      "time": "2026-12-12 02:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.1,
+      "tempDiff": "",
+      "humidity": 89,
+      "pressure": 1015,
+      "windDirection": 61,
+      "windSpeed": 2.4,
+      "time": "2026-12-12 01:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 15.4,
+      "tempDiff": "",
+      "humidity": 88,
+      "pressure": 1015,
+      "windDirection": 82,
+      "windSpeed": 4.5,
+      "time": "2026-12-12 00:00"
+    },
     {
       "rain1h": 0,
       "rain24h": 9999,
@@ -482,214 +690,6 @@
       "windDirection": 26,
       "windSpeed": 1.9,
       "time": "2026-12-11 16:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 16.1,
-      "tempDiff": "",
-      "humidity": 90,
-      "pressure": 1013,
-      "windDirection": 42,
-      "windSpeed": 2.2,
-      "time": "2026-12-11 15:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15.6,
-      "tempDiff": "",
-      "humidity": 91,
-      "pressure": 1013,
-      "windDirection": 33,
-      "windSpeed": 3.8,
-      "time": "2026-12-11 14:00"
-    },
-    {
-      "rain1h": 0.6,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15.2,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1014,
-      "windDirection": 69,
-      "windSpeed": 3.8,
-      "time": "2026-12-11 13:00"
-    },
-    {
-      "rain1h": 1.1,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15,
-      "tempDiff": "",
-      "humidity": 94,
-      "pressure": 1014,
-      "windDirection": 104,
-      "windSpeed": 3,
-      "time": "2026-12-11 12:00"
-    },
-    {
-      "rain1h": 1.1,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 14.8,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1016,
-      "windDirection": 95,
-      "windSpeed": 1.1,
-      "time": "2026-12-11 11:00"
-    },
-    {
-      "rain1h": 0.8,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 14.7,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1016,
-      "windDirection": 41,
-      "windSpeed": 1.9,
-      "time": "2026-12-11 10:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 14.1,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1015,
-      "windDirection": 49,
-      "windSpeed": 1.2,
-      "time": "2026-12-11 09:00"
-    },
-    {
-      "rain1h": 2.5,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 13.7,
-      "tempDiff": "",
-      "humidity": 94,
-      "pressure": 1014,
-      "windDirection": 7,
-      "windSpeed": 2,
-      "time": "2026-12-11 08:00"
-    },
-    {
-      "rain1h": 6.7,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 13.9,
-      "tempDiff": "",
-      "humidity": 94,
-      "pressure": 1014,
-      "windDirection": 356,
-      "windSpeed": 3.2,
-      "time": "2026-12-11 07:00"
-    },
-    {
-      "rain1h": 2.2,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 13.7,
-      "tempDiff": "",
-      "humidity": 94,
-      "pressure": 1013,
-      "windDirection": 90,
-      "windSpeed": 1.5,
-      "time": "2026-12-11 06:00"
-    },
-    {
-      "rain1h": 2.4,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 13.8,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1013,
-      "windDirection": 14,
-      "windSpeed": 3.7,
-      "time": "2026-12-11 05:00"
-    },
-    {
-      "rain1h": 3.9,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 13.8,
-      "tempDiff": "",
-      "humidity": 92,
-      "pressure": 1013,
-      "windDirection": 18,
-      "windSpeed": 4.5,
-      "time": "2026-12-11 04:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 14.9,
-      "tempDiff": "",
-      "humidity": 82,
-      "pressure": 1013,
-      "windDirection": 60,
-      "windSpeed": 2.3,
-      "time": "2026-12-11 03:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15.2,
-      "tempDiff": "",
-      "humidity": 80,
-      "pressure": 1014,
-      "windDirection": 85,
-      "windSpeed": 2.7,
-      "time": "2026-12-11 02:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15.2,
-      "tempDiff": "",
-      "humidity": 79,
-      "pressure": 1014,
-      "windDirection": 81,
-      "windSpeed": 3.3,
-      "time": "2026-12-11 01:00"
-    },
-    {
-      "rain1h": 0,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 15.4,
-      "tempDiff": "",
-      "humidity": 77,
-      "pressure": 1014,
-      "windDirection": 60,
-      "windSpeed": 4.8,
-      "time": "2026-12-11 00:00"
     }
   ],
   "climate": {
@@ -771,12 +771,12 @@
   },
   "radar": {
     "title": "华南",
-    "image": "/product/2026/12/11/RDCP/SEVP_AOC_RDCP_SLDAS3_ECREF_ASCN_L88_PI_20261211154200000.PNG?v=1797004343903",
+    "image": "/product/2026/12/12/RDCP/SEVP_AOC_RDCP_SLDAS3_ECREF_ASCN_L88_PI_20261212074200000.PNG?v=1797061970657",
     "url": "/publish/radar/huanan.html"
   },
   "aqi": {
-    "forecasttime": "2026-12-11 23:00",
-    "aqi": 19,
+    "forecasttime": "2026-12-12 15:00",
+    "aqi": 31,
     "aq": 1,
     "text": "优",
     "aqiCode": ""
