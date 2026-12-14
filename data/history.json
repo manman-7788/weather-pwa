@@ -524,10 +524,10 @@
   {
     "m": 12,
     "d": 14,
-    "avgTemp": 19.7,
+    "avgTemp": 18,
     "minTemp": 24.5,
     "maxTemp": 26.7,
-    "rain": 7.5,
+    "rain": 0,
     "maxWind": 0
   }
 ]
