@@ -542,10 +542,10 @@
   {
     "m": 12,
     "d": 16,
-    "avgTemp": 15.4,
-    "minTemp": 16.9,
-    "maxTemp": 25.1,
-    "rain": 1.5,
+    "avgTemp": 14.5,
+    "minTemp": 15.1,
+    "maxTemp": 17.7,
+    "rain": 5,
     "maxWind": 0
   }
 ]
