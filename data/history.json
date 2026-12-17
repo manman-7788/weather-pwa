@@ -551,10 +551,10 @@
   {
     "m": 12,
     "d": 17,
-    "avgTemp": 13.5,
+    "avgTemp": 13.7,
     "minTemp": 15.1,
     "maxTemp": 17.7,
-    "rain": 4.2,
+    "rain": 4,
     "maxWind": 0
   }
 ]
