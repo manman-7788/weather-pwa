@@ -578,10 +578,10 @@
   {
     "m": 12,
     "d": 20,
-    "avgTemp": 9.6,
+    "avgTemp": 9.1,
     "minTemp": 18.2,
     "maxTemp": 24.6,
-    "rain": 0.9,
+    "rain": 0.3,
     "maxWind": 0
   }
 ]
