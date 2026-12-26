@@ -6,24 +6,24 @@
       "city": "东莞",
       "url": "/publish/forecast/AGD/dongzuo.html"
     },
-    "publish_time": "2026-12-26 07:05",
+    "publish_time": "2026-12-26 10:55",
     "weather": {
-      "temperature": 10.1,
-      "temperatureDiff": -3.1,
+      "temperature": 11,
+      "temperatureDiff": -1.4,
       "airpressure": 9999,
-      "humidity": 51,
+      "humidity": 48,
       "rain": 0,
-      "rcomfort": 46,
+      "rcomfort": 47,
       "icomfort": -2,
       "info": "-",
       "img": "9999",
-      "feelst": 6.9
+      "feelst": 8.2
     },
     "wind": {
       "direct": "东北风",
-      "degree": 11,
-      "power": "3级",
-      "speed": 3.8
+      "degree": 15,
+      "power": "微风",
+      "speed": 3.2
     },
     "warn": {
       "alert": "2026年12月25日17时广东省东莞市气象台发布寒冷橙色预警信号",
@@ -50,16 +50,16 @@
       "city": "东莞",
       "url": "/publish/forecast/AGD/dongzuo.html"
     },
-    "publish_time": "2026-12-26 08:00",
+    "publish_time": "2026-12-26 12:00",
     "detail": [
       {
         "date": "2026-12-26",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "晴",
             "img": "0",
-            "temperature": "15"
+            "temperature": "14"
           },
           "wind": {
             "direct": "无持续风向",
@@ -81,7 +81,7 @@
       },
       {
         "date": "2026-12-27",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "晴",
@@ -108,7 +108,7 @@
       },
       {
         "date": "2026-12-28",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -135,7 +135,7 @@
       },
       {
         "date": "2026-12-29",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -162,7 +162,7 @@
       },
       {
         "date": "2026-12-30",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "多云",
@@ -189,7 +189,7 @@
       },
       {
         "date": "2026-12-31",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
             "info": "小雨",
@@ -216,36 +216,36 @@
       },
       {
         "date": "2027-01-01",
-        "pt": "2026-12-26 08:00",
+        "pt": "2026-12-26 12:00",
         "day": {
           "weather": {
-            "info": "阴",
-            "img": "2",
-            "temperature": "17"
+            "info": "多云",
+            "img": "1",
+            "temperature": "18"
           },
           "wind": {
-            "direct": "东北风",
-            "power": "3~4级"
+            "direct": "无持续风向",
+            "power": "微风"
           }
         },
         "night": {
           "weather": {
-            "info": "小雨",
-            "img": "7",
-            "temperature": "10"
+            "info": "多云",
+            "img": "1",
+            "temperature": "9"
           },
           "wind": {
-            "direct": "东北风",
-            "power": "3~4级"
+            "direct": "无持续风向",
+            "power": "微风"
           }
         },
-        "precipitation": 0.2
+        "precipitation": 0
       }
     ]
   },
   "air": {
-    "forecasttime": "2026-12-26 06:00",
-    "aqi": 64,
+    "forecasttime": "2026-12-26 10:00",
+    "aqi": 80,
     "aq": 2,
     "text": "良",
     "aqiCode": "99092"
@@ -316,7 +316,7 @@
     },
     {
       "time": "2026/12/26",
-      "max_temp": 15.2,
+      "max_temp": 14.9,
       "min_temp": 6.6,
       "day_img": "0",
       "day_text": "晴",
@@ -370,15 +370,54 @@
     },
     {
       "time": "2027/01/01",
-      "max_temp": 17.1,
-      "min_temp": 10.4,
-      "day_img": "2",
-      "day_text": "阴",
-      "night_img": "7",
-      "night_text": "小雨"
+      "max_temp": 18,
+      "min_temp": 9.9,
+      "day_img": "1",
+      "day_text": "多云",
+      "night_img": "1",
+      "night_text": "多云"
     }
   ],
   "passedchart": [
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 10.6,
+      "tempDiff": "",
+      "humidity": 48,
+      "pressure": 1024,
+      "windDirection": 26,
+      "windSpeed": 4.4,
+      "time": "2026-12-26 10:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 10.4,
+      "tempDiff": "",
+      "humidity": 49,
+      "pressure": 1024,
+      "windDirection": 350,
+      "windSpeed": 9.5,
+      "time": "2026-12-26 09:00"
+    },
+    {
+      "rain1h": 0,
+      "rain24h": 9999,
+      "rain12h": 9999,
+      "rain6h": 9999,
+      "temperature": 10.2,
+      "tempDiff": "",
+      "humidity": 50,
+      "pressure": 1023,
+      "windDirection": 32,
+      "windSpeed": 5.1,
+      "time": "2026-12-26 08:00"
+    },
     {
       "rain1h": 0,
       "rain24h": 9999,
@@ -651,45 +690,6 @@
       "windDirection": 9,
       "windSpeed": 4.3,
       "time": "2026-12-25 11:00"
-    },
-    {
-      "rain1h": 0.4,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 12.6,
-      "tempDiff": "",
-      "humidity": 92,
-      "pressure": 1019,
-      "windDirection": 335,
-      "windSpeed": 3.7,
-      "time": "2026-12-25 10:00"
-    },
-    {
-      "rain1h": 0.4,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 12.8,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1018,
-      "windDirection": 358,
-      "windSpeed": 5.9,
-      "time": "2026-12-25 09:00"
-    },
-    {
-      "rain1h": 0.8,
-      "rain24h": 9999,
-      "rain12h": 9999,
-      "rain6h": 9999,
-      "temperature": 12.9,
-      "tempDiff": "",
-      "humidity": 93,
-      "pressure": 1017,
-      "windDirection": 304,
-      "windSpeed": 6.6,
-      "time": "2026-12-25 08:00"
     }
   ],
   "climate": {
@@ -771,12 +771,12 @@
   },
   "radar": {
     "title": "华南",
-    "image": "/product/2026/12/25/RDCP/SEVP_AOC_RDCP_SLDAS3_ECREF_ASCN_L88_PI_20261225232400000.PNG?v=1798241793547",
+    "image": "/product/2026/12/26/RDCP/SEVP_AOC_RDCP_SLDAS3_ECREF_ASCN_L88_PI_20261226031800000.PNG?v=1798255672921",
     "url": "/publish/radar/huanan.html"
   },
   "aqi": {
-    "forecasttime": "2026-12-26 06:00",
-    "aqi": 64,
+    "forecasttime": "2026-12-26 10:00",
+    "aqi": 80,
     "aq": 2,
     "text": "良",
     "aqiCode": ""
