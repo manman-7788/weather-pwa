@@ -655,5 +655,14 @@
     "maxTemp": 11.7,
     "rain": 0,
     "maxWind": 0
+  },
+  {
+    "m": 12,
+    "d": 29,
+    "avgTemp": 11.8,
+    "minTemp": 10.3,
+    "maxTemp": 14.4,
+    "rain": 0,
+    "maxWind": 0
   }
 ]
