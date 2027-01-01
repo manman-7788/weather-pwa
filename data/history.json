@@ -686,9 +686,9 @@
   {
     "m": 1,
     "d": 1,
-    "avgTemp": 15.8,
-    "minTemp": 11.3,
-    "maxTemp": 18.2,
+    "avgTemp": 15.1,
+    "minTemp": 8.9,
+    "maxTemp": 11.7,
     "rain": 0,
     "maxWind": 0
   }
